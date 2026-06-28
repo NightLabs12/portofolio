@@ -54,7 +54,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex flex-col justify-center pt-14 pb-20 overflow-hidden">
+    <section className="relative min-h-screen flex flex-col justify-center pt-24 sm:pt-20 lg:pt-14 pb-20 overflow-hidden">
       {/* Glow blobs */}
       <div className="absolute top-1/4 -left-40 w-80 h-80 rounded-full bg-blue-700/15 blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/4 -right-40 w-96 h-96 rounded-full bg-blue-900/10 blur-[140px] pointer-events-none" />
