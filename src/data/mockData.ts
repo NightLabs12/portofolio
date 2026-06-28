@@ -71,7 +71,7 @@ export const profile = {
   },
   socials: {
     github: "https://github.com/NightLabs12",
-    linkedin: "https://linkedin.com/in/rosyiq-nurilhidayat-a07b0a275",
+    linkedin: "https://www.linkedin.com/in/rosyiq-nuril-hidayat/",
     email: "rosyiqnurilhidayat@gmail.com",
   },
   skills: [
