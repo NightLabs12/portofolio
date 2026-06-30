@@ -18,7 +18,7 @@ const translations = {
     "nav.projects": "Projects",
     "nav.about": "About",
     "nav.guestbook": "Guestbook",
-    "nav.achievements": "Achievements",
+    "nav.achievements": "Trainings",
     "nav.status": "status",
     "nav.location": "location",
     "nav.googleLogin": "Google Login",
@@ -35,16 +35,17 @@ const translations = {
     "hero.skills.title": "Core Skills",
     
     // Achievements Page
-    "achievements.title": "Achievements",
-    "achievements.subtitle": "A collection of certificates and badges I've earned throughout my professional and academic journey.",
+    "achievements.title": "Trainings",
+    "achievements.subtitle": "A collection of training certificates and badges I've earned throughout my professional and academic journey.",
     "achievements.search": "Search certificates...",
     "achievements.filter.type": "Filter by Type",
     "achievements.filter.category": "Filter by Category",
     "achievements.total": "Total",
     "achievements.issued": "Issued on",
     "achievements.credential": "Credential ID",
-    "achievements.empty": "No achievements match the selected filter criteria.",
+    "achievements.empty": "No trainings match the selected filter criteria.",
     
+
     // Projects Page
     "projects.title": "Projects",
     "projects.subtitle": "A showcase of both private and open-source projects I’ve built or contributed to.",
@@ -92,7 +93,7 @@ const translations = {
     "nav.projects": "Proyek",
     "nav.about": "Tentang",
     "nav.guestbook": "Buku Tamu",
-    "nav.achievements": "Pencapaian",
+    "nav.achievements": "Pelatihan",
     "nav.status": "status",
     "nav.location": "lokasi",
     "nav.googleLogin": "Masuk Google",
@@ -109,15 +110,16 @@ const translations = {
     "hero.skills.title": "Kemampuan Utama",
     
     // Achievements Page
-    "achievements.title": "Pencapaian",
-    "achievements.subtitle": "Koleksi sertifikat dan lencana yang telah saya raih sepanjang perjalanan profesional dan akademik saya.",
+    "achievements.title": "Pelatihan",
+    "achievements.subtitle": "Koleksi sertifikat pelatihan dan lencana yang telah saya raih sepanjang perjalanan profesional dan akademik saya.",
     "achievements.search": "Cari sertifikat...",
     "achievements.filter.type": "Filter berdasarkan Tipe",
     "achievements.filter.category": "Filter berdasarkan Kategori",
     "achievements.total": "Total",
     "achievements.issued": "Diterbitkan pada",
     "achievements.credential": "ID Kredensial",
-    "achievements.empty": "Tidak ada pencapaian yang sesuai dengan kriteria filter.",
+    "achievements.empty": "Tidak ada pelatihan yang sesuai dengan kriteria filter.",
+
     
     // Projects Page
     "projects.title": "Proyek",

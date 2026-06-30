@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Navbar from "../../components/Navbar";
 import { achievements, Achievement } from "../../data/mockData";
-import { Search, Award, ExternalLink, X, Copy, Check, ChevronDown, Eye } from "lucide-react";
+import { Search, Award, ExternalLink, X, Copy, Check, ChevronDown, Eye, FileText } from "lucide-react";
 import { useLanguage } from "../../context/LanguageContext";
 
 const PageFooter = () => (
@@ -157,8 +157,15 @@ export default function AchievementsPage() {
                 className="group glass border border-neutral-800/40 hover:border-blue-500/20 rounded-2xl overflow-hidden cursor-pointer transition-all duration-300 hover:shadow-lg hover:shadow-blue-900/10">
                 {/* Thumbnail */}
                 <div className="relative aspect-[4/3] bg-neutral-950 border-b border-neutral-800/40 overflow-hidden">
-                  <img src={ach.image} alt={loc(ach.title)}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-all duration-500" />
+                  {ach.image.endsWith('.pdf') ? (
+                    <div className="w-full h-full flex flex-col items-center justify-center bg-neutral-900/50 group-hover:scale-[1.03] transition-all duration-500">
+                      <FileText size={48} className="text-neutral-700 mb-2" />
+                      <span className="text-xs font-mono text-neutral-500">PDF Document</span>
+                    </div>
+                  ) : (
+                    <img src={ach.image} alt={loc(ach.title)}
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-all duration-500" />
+                  )}
                   <div className="absolute inset-0 bg-neutral-950/50 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
                     <div className="p-2.5 rounded-full bg-neutral-900/90 border border-neutral-700 text-blue-400">
                       <Eye size={16} />
@@ -209,9 +216,13 @@ export default function AchievementsPage() {
               className="absolute top-3 right-3 z-10 p-1.5 rounded-full bg-neutral-900/80 text-neutral-400 hover:text-white border border-neutral-800 transition-colors cursor-pointer">
               <X size={14} />
             </button>
-            <div className="aspect-[16/9] bg-neutral-950 border-b border-neutral-800 flex items-center justify-center overflow-hidden">
-              <img src={activeCertificate.image} alt={loc(activeCertificate.title)}
-                className="max-w-full max-h-full object-contain" />
+            <div className="aspect-[16/9] bg-neutral-950 border-b border-neutral-800 flex items-center justify-center overflow-hidden relative">
+              {activeCertificate.image.endsWith('.pdf') ? (
+                <iframe src={activeCertificate.image} className="w-full h-full border-none" title={loc(activeCertificate.title)} />
+              ) : (
+                <img src={activeCertificate.image} alt={loc(activeCertificate.title)}
+                  className="max-w-full max-h-full object-contain" />
+              )}
             </div>
             <div className="p-5 space-y-4">
               <div>

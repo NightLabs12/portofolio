@@ -469,5 +469,51 @@ export const achievements: Achievement[] = [
     category: "Course",
     tags: ["Frontend", "HTML", "CSS", "Web"],
     image: "/images/achievements/web-programming.png"
-  }
+  },
+  {
+    id: "a4",
+    title: { en: "Microsoft Excel Certification", id: "Sertifikasi Microsoft Excel" },
+    issuer: "Lembaga Pelatihan",
+    credentialId: "EXCEL-001",
+    credentialUrl: "/images/achievements/Sertifikat_Excel_Rosyiq_Nuril_Hidayat.pdf",
+    issuedDate: { en: "2023", id: "2023" },
+    category: "Course",
+    tags: ["Excel"],
+    image: "/images/achievements/Sertifikat_Excel_Rosyiq_Nuril_Hidayat.png"
+  },
+  {
+    id: "a5",
+    title: { en: "Flutter Development", id: "Pengembangan Flutter" },
+    issuer: "Lembaga Pelatihan",
+    credentialId: "FLUTTER-001",
+    credentialUrl: "/images/achievements/Sertifikat_Flutter_Rosyiq_Nuril_Hidayat.pdf",
+    issuedDate: { en: "2023", id: "2023" },
+    category: "Course",
+    tags: ["Flutter", "Mobile"],
+    image: "/images/achievements/Sertifikat_Flutter_Rosyiq_Nuril_Hidayat.png"
+  },
+  {
+    id: "a6",
+    title: { en: "Internet of Things (IoT)", id: "Internet of Things (IoT)" },
+    issuer: "Lembaga Pelatihan",
+    credentialId: "IOT-001",
+    credentialUrl: "/images/achievements/Sertifikat_IoT_Rosyiq_Nuril_Hidayat.pdf",
+    issuedDate: { en: "2023", id: "2023" },
+    category: "Course",
+    tags: ["IoT"],
+    image: "/images/achievements/Sertifikat_IoT_Rosyiq_Nuril_Hidayat.png"
+  },
+
+  {
+    id: "a8",
+    title: { en: "ReactJS Development", id: "Pengembangan ReactJS" },
+    issuer: "Lembaga Pelatihan",
+    credentialId: "REACT-001",
+    credentialUrl: "/images/achievements/Sertifikat_ReactJS_Rosyiq_Nuril_Hidayat.pdf",
+    issuedDate: { en: "2023", id: "2023" },
+    category: "Course",
+    tags: ["ReactJS", "Frontend"],
+    image: "/images/achievements/Sertifikat_ReactJS_Rosyiq_Nuril_Hidayat.png"
+  },
+
 ];
