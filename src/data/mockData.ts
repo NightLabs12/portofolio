@@ -96,6 +96,7 @@ export const projects: Project[] = [
     },
     tags: ["Laravel", "PHP", "PostgreSQL", "Bootstrap", "Git"],
     githubUrl: "https://github.com/NightLabs12",
+    liveUrl: "http://172.232.245.132/mini-erp/",
     architecture: {
       frontend: "HTML5/TailwindCSS & JavaScript dengan integrasi Blade templates.",
       backend: "Laravel Framework dengan RESTful API architecture.",
@@ -233,6 +234,60 @@ export const projects: Project[] = [
     lessons: {
       en: "Through this project, I gained a solid understanding of mobile development lifecycle with Flutter and REST API architecture in Laravel. I also learned the importance of designing user-friendly interfaces (UI/UX), especially for reader-focused applications.",
       id: "Melalui proyek ini, saya memperoleh pemahaman yang solid tentang siklus hidup pengembangan aplikasi mobile Flutter serta arsitektur REST API di Laravel. Saya juga belajar pentingnya merancang antarmuka pengguna (UI/UX) yang ramah pengguna, terutama untuk aplikasi yang berfokus pada pembacaan teks yang nyaman."
+    }
+  },
+  {
+    id: "4",
+    slug: "flowly-landing-page",
+    title: "Flowly SaaS Landing Page",
+    description: {
+      en: "Bilingual (ID/EN) SaaS landing page for a fictional product, built with React, Vite, and Framer Motion.",
+      id: "Landing page SaaS dua bahasa (ID/EN) untuk produk fiktif, dibangun dengan React, Vite, dan Framer Motion."
+    },
+    fullDescription: {
+      en: "Flowly is a demo landing page for a fictional productivity workspace. It ships a complete marketing page (hero, dashboard mockup, social proof, features, how it works, interactive product preview, pricing, testimonials, FAQ, and final CTA) with an Indonesian/English language switch, keyboard-accessible dialogs, and motion that respects prefers-reduced-motion. All logos, numbers, testimonials, and accounts are explicitly labeled as demo content.",
+      id: "Flowly adalah landing page demo untuk produk ruang kerja produktivitas fiktif. Halaman pemasaran lengkap (hero, mockup dashboard, social proof, fitur, cara kerja, preview produk interaktif, harga, testimoni, FAQ, dan CTA penutup) disertai sakelar bahasa Indonesia/Inggris, dialog yang ramah keyboard, serta animasi yang menghormati prefers-reduced-motion. Semua logo, angka, testimoni, dan akun diberi label demo secara eksplisit."
+    },
+    tags: ["React", "Vite", "Framer Motion", "JavaScript", "CSS"],
+    githubUrl: "https://github.com/NightLabs12/flowly",
+    liveUrl: "http://172.232.245.132/flowly/",
+    architecture: {
+      frontend: "React 18 + Vite dengan komponen terpisah per section, animasi Framer Motion, dan dictionary i18n ID/EN tanpa dependensi tambahan.",
+      backend: "Tidak ada backend; sepenuhnya situs statis yang di-build menjadi aset hashed.",
+      database: "Tidak ada database. Preferensi bahasa disimpan di localStorage (kunci flowly-language).",
+      infrastructure: "Di-build di dalam image Docker (Node) dan disajikan nginx pada path /flowly/ di balik Traefik."
+    },
+    keyFeatures: {
+      en: [
+        "Bilingual UI (Indonesian/English) with persisted language preference and synced document metadata.",
+        "Four interactive product preview tabs with keyboard navigation (Tab, Arrow Left/Right).",
+        "Accessible dialogs (login, signup, privacy, terms) with Escape handling and focus return.",
+        "Motion with reduced-motion fallbacks: scroll reveal, reading progress, staggered headline, animated timeline.",
+        "Responsive layout with no horizontal overflow down to 390 px."
+      ],
+      id: [
+        "Antarmuka dua bahasa (Indonesia/Inggris) dengan preferensi tersimpan dan metadata dokumen yang ikut berubah.",
+        "Empat tab preview produk interaktif dengan navigasi keyboard (Tab, panah kiri/kanan).",
+        "Dialog aksesibel (login, signup, privasi, ketentuan) dengan Escape dan pengembalian fokus.",
+        "Animasi dengan fallback reduced-motion: scroll reveal, progres baca, headline stagger, garis waktu animasi.",
+        "Tata letak responsif tanpa overflow horizontal hingga lebar 390 px."
+      ]
+    },
+    category: "Personal Project",
+    type: "Web",
+    views: 96,
+    image: "/images/projects/flowly.png",
+    overview: {
+      en: "Flowly explores how a marketing page can feel deliberate instead of templated: a single solid violet accent, typographic timeline instead of icon circles, two balanced pricing tiers, and demo-labeled proof points. The language switch updates every string, html lang, page title, meta description, and OG tags without shifting the layout.",
+      id: "Flowly mengeksplorasi bagaimana halaman pemasaran bisa terasa disengaja alih-alih templat: satu aksen violet solid, garis waktu tipografis alih-alih ikon bulat, dua tier harga yang seimbang, dan bukti sosial berlabel demo. Sakelar bahasa memperbarui seluruh teks, html lang, judul, meta description, dan tag OG tanpa menggeser tata letak."
+    },
+    challenges: {
+      en: "Keeping every string out of the components while supporting two languages without layout shift was the main challenge. The solution was a single typed dictionary plus a provider that writes html lang and document metadata, so components only read keys and the layout never depends on copy length. The second challenge was motion: every animation needed a reduced-motion path and a fallback when IntersectionObserver is unavailable.",
+      id: "Tantangan utamanya adalah mengeluarkan semua teks dari komponen namun tetap mendukung dua bahasa tanpa pergeseran tata letak. Solusinya adalah satu dictionary bertipe plus provider yang menulis html lang dan metadata dokumen, sehingga komponen hanya membaca kunci dan tata letak tidak bergantung pada panjang teks. Tantangan kedua adalah animasi: setiap animasi butuh jalur reduced-motion dan fallback bila IntersectionObserver tidak tersedia."
+    },
+    lessons: {
+      en: "I learned to treat copy as data, to test accessibility with a keyboard only, and to keep animation budgets honest: no infinite loops, no motion that hides content, and no effect that cannot be disabled. Building the Docker/nginx deployment also taught me how base paths interact with client routing and asset hashing.",
+      id: "Saya belajar memperlakukan teks sebagai data, menguji aksesibilitas hanya dengan keyboard, dan menjaga anggaran animasi tetap jujur: tanpa loop tanpa henti, tanpa gerak yang menyembunyikan konten, dan tanpa efek yang tidak bisa dimatikan. Menyiapkan deployment Docker/nginx juga mengajarkan bagaimana base path berinteraksi dengan routing klien dan hashing aset."
     }
   }
 ];

@@ -63,6 +63,9 @@ const translations = {
     "detail.features": "Features",
     "detail.challenges": "Challenges & Solutions",
     "detail.lessons": "Lessons Learned",
+    "detail.liveDemo": "Open Live Demo",
+    "detail.sourceCode": "Source Code",
+    "detail.demoNote": "This live demo runs on a personal VPS over plain HTTP.",
     
     // General
     "available": "Available for freelance & full-time positions",
@@ -138,6 +141,9 @@ const translations = {
     "detail.features": "Fitur Utama",
     "detail.challenges": "Tantangan & Solusi",
     "detail.lessons": "Pelajaran yang Didapat",
+    "detail.liveDemo": "Buka Demo Langsung",
+    "detail.sourceCode": "Kode Sumber",
+    "detail.demoNote": "Demo ini berjalan di VPS pribadi melalui HTTP biasa.",
     
     // General
     "available": "Tersedia untuk posisi freelance & full-time",

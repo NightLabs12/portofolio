@@ -3,7 +3,7 @@
 import React, { use, useState, useEffect } from "react";
 import Navbar from "../../../components/Navbar";
 import { projects } from "../../../data/mockData";
-import { ArrowLeft, Eye, Share2, Check, Terminal } from "lucide-react";
+import { ArrowLeft, Eye, Share2, Check, Terminal, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { useLanguage } from "../../../context/LanguageContext";
 import { supabase } from "../../../lib/supabase";
@@ -33,6 +33,12 @@ function TechBadge({ tech }: { tech: string }) {
     colorClasses = "border-emerald-950/60 bg-emerald-950/10 text-emerald-400";
   } else if (techLower.includes("typescript") || techLower.includes("next")) {
     colorClasses = "border-indigo-950/60 bg-indigo-950/10 text-indigo-400";
+  } else if (techLower.includes("react")) {
+    colorClasses = "border-cyan-950/60 bg-cyan-950/10 text-cyan-400";
+  } else if (techLower.includes("vite")) {
+    colorClasses = "border-violet-950/60 bg-violet-950/10 text-violet-400";
+  } else if (techLower.includes("framer")) {
+    colorClasses = "border-fuchsia-950/60 bg-fuchsia-950/10 text-fuchsia-400";
   }
 
   return (
@@ -195,6 +201,36 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ slug: 
             <p className="text-neutral-400 text-sm leading-relaxed">
               {loc(project.description)}
             </p>
+
+            {/* Live demo + source links */}
+            <div className="flex flex-wrap items-center gap-3">
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-blue-600 text-white hover:bg-blue-500 transition-colors"
+                >
+                  <ExternalLink size={14} />
+                  <span>{t("detail.liveDemo")}</span>
+                </a>
+              )}
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-neutral-900 border border-neutral-800 text-neutral-300 hover:text-white hover:border-neutral-700 transition-colors"
+              >
+                <Terminal size={14} />
+                <span>{t("detail.sourceCode")}</span>
+              </a>
+            </div>
+
+            {project.liveUrl && (
+              <p className="text-[11px] font-mono text-neutral-600 -mt-3">
+                {t("detail.demoNote")}
+              </p>
+            )}
 
             {/* Banner Image — klik untuk perbesar */}
             <div
