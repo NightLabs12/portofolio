@@ -1,0 +1,35 @@
+name: portofolio
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: docker/web/Dockerfile
+    restart: unless-stopped
+    networks:
+      - coolify
+    environment:
+      NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:-}
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
+    labels:
+      traefik.enable: 'true'
+      traefik.docker.network: coolify
+      # Catch-all: semua path yang tidak dipakai mini-erp/flowly masuk ke sini.
+      traefik.http.routers.portofolio.rule: 'Host(`${PUBLIC_HOST:-172.232.245.132}`)'
+      traefik.http.routers.portofolio.entrypoints: http
+      # Di atas catchall Coolify (-1000), di bawah mini-erp/flowly (200).
+      traefik.http.routers.portofolio.priority: '50'
+      traefik.http.routers.portofolio.service: portofolio-web
+      traefik.http.services.portofolio-web.loadbalancer.server.port: '3000'
+    mem_limit: 512m
+    healthcheck:
+      test: ['CMD-SHELL', 'wget -q -O /dev/null http://127.0.0.1:3000/ || exit 1']
+      interval: 15s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+
+networks:
+  coolify:
+    external: true
+    name: coolify
